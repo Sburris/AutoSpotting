@@ -4,7 +4,7 @@ go 1.14
 
 require (
 	github.com/aws/aws-lambda-go v1.32.0
-	github.com/aws/aws-sdk-go v1.44.44
+	github.com/aws/aws-sdk-go v1.55.8
 	github.com/cristim/ec2-instances-info v0.0.0-20220623102241-067009cd38ea
 	github.com/davecgh/go-spew v1.1.1
 	github.com/mattn/goveralls v0.0.11
