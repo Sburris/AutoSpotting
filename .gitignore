@@ -1,0 +1,12 @@
+build
+debug
+/autospotting
+/AutoSpotting
+coverage.out
+.vscode/
+handler.zip
+*.coverprofile
+.idea/
+Makefile.lambda
+.history
+.DS_Store
